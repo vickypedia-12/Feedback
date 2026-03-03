@@ -1,0 +1,17 @@
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Infrastructure.deps.json
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Infrastructure.dll
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Infrastructure.pdb
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Application.dll
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Domain.dll
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Application.pdb
+D:\Work\Projects\Feedback\Feedback.Infrastructure\bin\Debug\net8.0\Feedback.Domain.pdb
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.csproj.AssemblyReference.cache
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.AssemblyInfoInputs.cache
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.AssemblyInfo.cs
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.2629B000.Up2Date
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.dll
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\refint\Feedback.Infrastructure.dll
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\Feedback.Infrastructure.pdb
+D:\Work\Projects\Feedback\Feedback.Infrastructure\obj\Debug\net8.0\ref\Feedback.Infrastructure.dll

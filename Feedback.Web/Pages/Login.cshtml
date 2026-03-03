@@ -1,0 +1,32 @@
+@page
+@model Feedback.Web.Pages.LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login</h2>
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="message error">@Model.ErrorMessage</div>
+}
+
+<form method="post">
+    <div class="row">
+        <label asp-for="Input.Username"></label>
+        <input asp-for="Input.Username" />
+        <span asp-validation-for="Input.Username"></span>
+    </div>
+    <div class="row">
+        <label asp-for="Input.Password"></label>
+        <input asp-for="Input.Password" type="password" />
+        <span asp-validation-for="Input.Password"></span>
+    </div>
+    <button type="submit">Sign In</button>
+</form>
+
+<p style="margin-top: 12px;">Demo credentials: <strong>demo / password123</strong></p>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

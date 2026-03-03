@@ -1,0 +1,11 @@
+D:\Work\Projects\Feedback\Feedback.Domain\bin\Debug\net8.0\Feedback.Domain.deps.json
+D:\Work\Projects\Feedback\Feedback.Domain\bin\Debug\net8.0\Feedback.Domain.dll
+D:\Work\Projects\Feedback\Feedback.Domain\bin\Debug\net8.0\Feedback.Domain.pdb
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.AssemblyInfoInputs.cache
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.AssemblyInfo.cs
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.csproj.CoreCompileInputs.cache
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.dll
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\refint\Feedback.Domain.dll
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\Feedback.Domain.pdb
+D:\Work\Projects\Feedback\Feedback.Domain\obj\Debug\net8.0\ref\Feedback.Domain.dll

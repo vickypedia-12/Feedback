@@ -1,0 +1,85 @@
+@page
+@model Feedback.Web.Pages.IndexModel
+@{
+    ViewData["Title"] = "Assessment";
+}
+
+<div class="header">
+    <h2>Assessment Result</h2>
+    <form method="post" asp-page-handler="Logout">
+        <button type="submit">Logout</button>
+    </form>
+</div>
+
+<p><strong>User:</strong> @Model.Username</p>
+<p><strong>Score:</strong> @Model.Score</p>
+
+@if (!string.IsNullOrWhiteSpace(Model.SuccessMessage))
+{
+    <div class="message success">@Model.SuccessMessage</div>
+}
+
+<h3>Feedback Form</h3>
+<form method="post">
+    <div class="row">
+        <label>Do you agree with this score?</label>
+        <div class="radio-group">
+            <label class="radio-item">
+                <input asp-for="Input.Agreement" type="radio" value="Agree" id="agree-option" /> Agree
+            </label>
+            <label class="radio-item">
+                <input asp-for="Input.Agreement" type="radio" value="Disagree" id="disagree-option" /> Disagree
+            </label>
+        </div>
+        <span asp-validation-for="Input.Agreement"></span>
+    </div>
+
+    <div class="row" id="disagree-reasons-row" style="display: none;">
+        <label asp-for="Input.SelectedDisagreementReasons">Why do you disagree? (select one or more)</label>
+        <select asp-for="Input.SelectedDisagreementReasons" asp-items="Model.DisagreementOptions" multiple size="6"></select>
+        <span asp-validation-for="Input.SelectedDisagreementReasons"></span>
+    </div>
+
+    <div class="row">
+        <label asp-for="Input.Reason">Reason / Justification</label>
+        <textarea asp-for="Input.Reason" rows="4" id="reason-input"></textarea>
+        <span asp-validation-for="Input.Reason"></span>
+    </div>
+
+    <button type="submit">Submit Feedback</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        (function () {
+            const disagreeOption = document.getElementById('disagree-option');
+            const reasonsRow = document.getElementById('disagree-reasons-row');
+            const reasonInput = document.getElementById('reason-input');
+            const reasonsSelect = document.getElementById('Input_SelectedDisagreementReasons');
+
+            function updateDisagreeState() {
+                const isDisagree = disagreeOption && disagreeOption.checked;
+                reasonsRow.style.display = isDisagree ? 'block' : 'none';
+                if (reasonInput) {
+                    reasonInput.required = !!isDisagree;
+                }
+                if (reasonsSelect) {
+                    reasonsSelect.disabled = !isDisagree;
+                    reasonsSelect.required = !!isDisagree;
+                    if (!isDisagree) {
+                        for (const option of reasonsSelect.options) {
+                            option.selected = false;
+                        }
+                    }
+                }
+            }
+
+            document.querySelectorAll('input[name="Input.Agreement"]').forEach(function (radio) {
+                radio.addEventListener('change', updateDisagreeState);
+            });
+
+            updateDisagreeState();
+        })();
+    </script>
+}
